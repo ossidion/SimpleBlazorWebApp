@@ -1,0 +1,34 @@
+# ==============================
+# Build output
+# ==============================
+bin/
+obj/
+
+# ==============================
+# Visual Studio
+# ==============================
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# ==============================
+# ASP.NET / Blazor / Web
+# ==============================
+wwwroot/lib/
+*.db
+*.log
+*.tmp
+
+# ==============================
+# Configuration / secrets
+# ==============================
+appsettings.Development.json
+appsettings.json
+secrets.json
+
+# ==============================
+# Other temporary files
+# ==============================
+*.DS_Store
